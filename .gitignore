@@ -1,0 +1,8 @@
+# Planilhas e fotos de tickets reais nunca v?o para o reposit?rio
+*.xlsx
+*.xlsm
+*.jpg
+*.jpeg
+*.png
+saida/
+lista.txt
